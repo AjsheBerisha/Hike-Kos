@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shtigjet - HikeKos</title>
+    <link rel="stylesheet" href=".css/shtigjet.css">
+</head>
+<body>
+    <header>
+        <nav>
+        <h2>HikeKos</h2>
+            <ul>
+                <li><a href="ballina.html">Ballina</a></li>
+                <li><a href="shtigjet.html">Shtigjet</a></li>
+                <li><a href="udhezuesi.html">Udhëzuesi</a></li>
+                 <li><a href="login.html">Login</a></li>
+                  <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Zbulo shtigjet e Kosovës</h1>
+            <p>Eksploro majat më të bukura dhe planifiko ecjen tënde.</p>
+            </section>
+
+            <section class="search-section">
+                <h2>Gjej shtegun tënd</h2>
+                <input type="text" id="searchInput" placeholder="Kërko shtigjet..." onkeyup="searchTrails()">
+                <div class="filter-buttons">
+                <button onclick="filterTrails('all')">Të gjitha</button>
+                <button onclick="filterTrails('lehta')">Lehtë</button>
+                <button onclick="filterTrails('mesatare')">Mesatare</button>
+                <button onclick="filterTrails('veshtira')">Vështirë</button>
+                </div>
+            </section>
+
+            <section>
+                <h2>Destinacionet malore</h2>
+
+                <div class="trail-grid">
+
+
+
+                     <article class="trail" data-category="lehta">
+                        <img src="images/vjellaku.jpg" alt="Maja e Vjellakut">
+                        <h3>Maja e Vjellakut</h3>
+                        <p>2,014 m | E lehtë</p>
+                        <button onclick="showInfo('vjellaku')">Shiko detajet</button>
+
+                        <div id="vjellaku" hidden>
+                            <p>Lokacioni: Podi i Jakupit, Pejë</p>
+                            <p>Lartësia: 2,014 m</p>
+                            <p>Distanca: Reth 8 km vajtje-ardhje</p>
+                            <p>Kohëzgjatja: Rreth 4 orë</p>
+                            <p>Vështirësia: E lehtë</p>
+                        </div>
+                        </article>
+
+                         <article class="trail" data-category="mesatare">
+                        <img src="images/oshlaku.jpg" alt="Oshlaku">
+                        <h3>Oshlaku</h3>
+                        <p>2,212 m | Mesatare</p>
+                        <button onclick="showInfo('oshlaku')">Shiko detajet</button>
+
+                        <div id="oshlaku" hidden>
+                            <p>Lokacioni: Prevallë, Malet e Sharrit</p>
+                            <p>Lartësia: 2,212 m</p>
+                            <p>Distanca: 12 km vajtje-ardhje</p>
+                            <p>Kohëzgjatja: 5-7 orë</p>
+                            <p>Vështirësia: Mesatare</p>
+                        </div>
+                        </article>
+
+                    <article class="trail" data-category="veshtira">
+                        <img src="images/gjeravica.jpg" alt="Gjeravica">
+                        <h3>Gjeravica</h3>
+                        <p>2,656 m | E vështirë</p>
+                        <button onclick="showInfo('gjeravica')">Shiko detajet</button>
+
+                        <div id="gjeravica" class="trail-info" hidden>
+                            <p>Lokacioni: Gropa e Erenikut, Junik</p>
+                            <p>Lartësia: 2,656 m</p>
+                            <p>Distanca: 12-13 km vajtje-ardhje</p>
+                            <p>Kohëzgjatja: 6-7 orë</p>
+                            <p>Vështirësia: E vështirë</p>
+                        </div>
+
+                    </article>
+
+                    <article class="trail" data-category="mesatare">
+                        <img src="images/hajla.jpg" alt="Maja e Hajlës">
+                        <h3>Maja e Hajlës</h3>
+                        <p>2,403 m | Mesatare</p>
+                        <button onclick="showInfo('hajla')">Shiko detajet</button>
+
+                        <div id="hajla" hidden>
+                            <p>Lokacioni: Rugovë, Pejë</p>
+                            <p>Lartësia: 2,403 m</p>
+                            <p>Distanca: 8-9 km</p>
+                            <p>Kohëzgjatja: 4-5 orë</p>
+                            <p>Vështirësia: Mesatare</p>
+                        </div>
+                        </article>
+
+                        <article class="trail" data-category="veshtira">
+                            <img src="images/luboteni.jpg" alt="Luboteni">
+                            <h3>Luboteni</h3>
+                            <p>2,498 m | Mesatare</p>
+                            <button onclick="showInfo('luboteni')">Shiko detajet</button>
+
+                            <div id="luboteni" class="trail-info" hidden>
+                                <p>Lokacioni: Strazhë, Kaçanik</p>
+                                <p>Lartësia: 2,498 m</p>
+                                <p>Distanca: 17.1 km vajtje-ardhje</p>
+                                <p>Kohëzgjatja: 9 orë</p>
+                                <p>Vështirësia: E vështirë</p>
+                            </div>
+                            </article>
+
+                            <article class="trail" data-category="veshtira">
+                                <img src="images/pikellima.jpg" alt="Pikellima">
+                                <h3>Maja e Pikellimës</h3>
+                                <p>2,393 m | E vështirë</p>
+                                <button onclick="showInfo('pikellima')">Shiko detajet</button>
+
+                                <div id="pikellima" class="trail-info" hidden>
+                                    <p>Lokacioni: Mali i Koritnikut</p>
+                                    <p>Lartësia: 2,393 m</p>
+                                    <p>Distanca: 19-20 km vajtje-ardhje</p>
+                                    <p>Kohëzgjatja: 7-8 orë</p>
+                                    <p>Vështirësia: E vështirë</p>
+                                </div>
+                            </article>
+
+                            <article class="trail" data-category="veshtira">
+                                <img src="images/vertopi.jpg" alt="Vërtopi">
+                                <h3>Vërtopi</h3>
+                                <p>2,555 m | E vështirë</p>
+                                <button onclick="showInfo('vertopi')">Shiko detajet</button>
+
+                                <div id="vertopi" hidden>
+                                    <p>Lokacioni: Malet e Sharrit</p>
+                                    <p>Lartësia: 2,555 m</p>
+                                    <p>Distanca: 19.5 km vajtje-ardhje</p>
+                                    <p>Kohëzgjatja: 6 orë</p>
+                                    <p>Vështirësia: E vështirë</p>
+                                </div>
+                                </article>
+
+                        </div>
+
+            </section>
+
+            <section class="hiking-tips">
+                <h2>Këshilla për ecje në mal</h2>
+                <p>Kontrollo motin, merr ujë të mjaftueshëm dhe përgatitu para nisjes.</p>
+               
+            </section>
+    </main>
+
+       <footer>
+        <h3>HikeKos</h3>
+        <p>Eksploro natyrën, zbulo Kosovën.</p>
+        <p>© 2026 HikeKos</p>
+    </footer>
+
+    <script src=".js/shtigjet.js"></script>
+</body>
+</html>
