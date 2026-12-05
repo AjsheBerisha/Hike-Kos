@@ -28,12 +28,7 @@
             <section class="search-section">
                 <h2>Gjej shtegun tënd</h2>
                 <input type="text" id="searchInput" placeholder="Kërko shtigjet..." onkeyup="searchTrails()">
-                <div class="filter-buttons">
-                <button onclick="filterTrails('all')">Të gjitha</button>
-                <button onclick="filterTrails('lehta')">Lehtë</button>
-                <button onclick="filterTrails('mesatare')">Mesatare</button>
-                <button onclick="filterTrails('veshtira')">Vështirë</button>
-                </div>
+               
             </section>
 
             <section>
@@ -46,7 +41,7 @@
                      <article class="trail" data-category="lehta">
                         <img src="images/vjellaku.jpg" alt="Maja e Vjellakut">
                         <h3>Maja e Vjellakut</h3>
-                        <p>2,014 m | E lehtë</p>
+                        <p>2,014 m | Lehtë</p>
                         <button onclick="showInfo('vjellaku')">Shiko detajet</button>
 
                         <div id="vjellaku" hidden>
@@ -59,7 +54,7 @@
                         </article>
 
                          <article class="trail" data-category="mesatare">
-                        <img src="images/oshlaku.jpg" alt="Oshlaku">
+                        <img src="images/oshlaku.png" alt="Oshlaku">
                         <h3>Oshlaku</h3>
                         <p>2,212 m | Mesatare</p>
                         <button onclick="showInfo('oshlaku')">Shiko detajet</button>
@@ -76,7 +71,7 @@
                     <article class="trail" data-category="veshtira">
                         <img src="images/gjeravica.jpg" alt="Gjeravica">
                         <h3>Gjeravica</h3>
-                        <p>2,656 m | E vështirë</p>
+                        <p>2,656 m | Vështirë</p>
                         <button onclick="showInfo('gjeravica')">Shiko detajet</button>
 
                         <div id="gjeravica" class="trail-info" hidden>
@@ -90,7 +85,7 @@
                     </article>
 
                     <article class="trail" data-category="mesatare">
-                        <img src="images/hajla.jpg" alt="Maja e Hajlës">
+                        <img src="images/hajla.jpeg" alt="Maja e Hajlës">
                         <h3>Maja e Hajlës</h3>
                         <p>2,403 m | Mesatare</p>
                         <button onclick="showInfo('hajla')">Shiko detajet</button>
@@ -115,14 +110,14 @@
                                 <p>Lartësia: 2,498 m</p>
                                 <p>Distanca: 17.1 km vajtje-ardhje</p>
                                 <p>Kohëzgjatja: 9 orë</p>
-                                <p>Vështirësia: E vështirë</p>
+                                <p>Vështirësia: Vështirë</p>
                             </div>
                             </article>
 
                             <article class="trail" data-category="veshtira">
-                                <img src="images/pikellima.jpg" alt="Pikellima">
+                                <img src="images/pikellima.jpeg" alt="Pikellima">
                                 <h3>Maja e Pikellimës</h3>
-                                <p>2,393 m | E vështirë</p>
+                                <p>2,393 m | Vështirë</p>
                                 <button onclick="showInfo('pikellima')">Shiko detajet</button>
 
                                 <div id="pikellima" class="trail-info" hidden>
@@ -135,9 +130,9 @@
                             </article>
 
                             <article class="trail" data-category="veshtira">
-                                <img src="images/vertopi.jpg" alt="Vërtopi">
+                                <img src="images/vertopi.jpeg" alt="Vërtopi">
                                 <h3>Vërtopi</h3>
-                                <p>2,555 m | E vështirë</p>
+                                <p>2,555 m | Vështirë</p>
                                 <button onclick="showInfo('vertopi')">Shiko detajet</button>
 
                                 <div id="vertopi" hidden>
@@ -146,6 +141,21 @@
                                     <p>Distanca: 19.5 km vajtje-ardhje</p>
                                     <p>Kohëzgjatja: 6 orë</p>
                                     <p>Vështirësia: E vështirë</p>
+                                </div>
+                                </article>
+
+                                  <article class="trail" data-category="mesatare">
+                                <img src="images/vajusha.jpeg" alt="Vajusha">
+                                <h3>Vajusha</h3>
+                                <p>2,057 m | Mesatare</p>
+                                <button onclick="showInfo('vertopi')">Shiko detajet</button>
+
+                                <div id="vertopi" hidden>
+                                    <p>Lokacioni: Kelmend, Shqipëri</p>
+                                    <p>Lartësia: 2,057 m</p>
+                                    <p>Distanca: 8.8 km vajtje-ardhje</p>
+                                    <p>Kohëzgjatja: Reth 5 orë</p>
+                                    <p>Vështirësia: Mesatare</p>
                                 </div>
                                 </article>
 

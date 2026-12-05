@@ -1,0 +1,150 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: ivory;
+    color: darkslategray;
+}
+
+header{
+    background-color: darkgreen;
+    padding: 20px 40px;
+}
+
+@media(max-width: 768px){
+    header{
+        padding: 15px;
+    }
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media(max-width: 768px){
+    nav{
+        flex-direction: column;
+    }
+}
+
+nav h2{
+    color:white;
+    margin: 0;
+}
+
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+.intro{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.intro h1{
+    color:darkgreen;
+    font-size: 32px;
+}
+
+.intro p{
+    font-size: 17px;
+}
+
+.search-section{
+    text-align:center;
+    padding: 20px;
+}
+
+.search-section input{
+    width: 60%;
+    padding:12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.filter-buttons{
+    margin-top: 20px;
+}
+
+.filter-buttons button{
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.trail-grid{
+    display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.trail{
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 280px;
+    border: 1px solid lightgray;
+}
+
+.trail img{
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+.trail h3{
+    color: darkgreen;
+    padding: 0 15px;
+}
+
+.trail p{
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+.trail button{
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.trail-info{
+    padding: 10px 15px;
+    line-height: 1.6;
+}
+
+.hiking-tips{
+    background-color: antiquewhite;
+    padding: 30px;
+    margin: 30px;
+}
+
+.hiking-tips h2{
+    color: darkgreen;
+}
+
+footer{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
