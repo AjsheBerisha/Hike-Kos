@@ -1,0 +1,78 @@
+body{
+    background-color: ivory;
+    color: darkslategray;
+    font-family: Arial;
+    margin:0;
+}
+
+header{
+    background-color: darkgreen;
+    padding: 20px 40px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    color:white;
+    margin:0;
+}
+
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin:0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+.guide-intro{
+    text-align: center;
+    padding: 40px;
+}
+
+.guide-intro h2{
+    color: darkgreen;
+}
+
+.guide-section{
+    padding: 20px 8%;
+}
+
+.guide-section h2{
+    color:darkgreen;
+}
+
+.guide-section article{
+    margin-bottom: 20px;
+}
+
+.guide-section li{
+    margin-bottom: 8px;
+}
+
+footer{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px){
+    nav{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+

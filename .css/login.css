@@ -1,0 +1,99 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: ivory;
+    color:darkslategray
+    margin: 0;
+}
+
+header{
+    background-color: darkgreen;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2{
+    color: white;
+}
+
+nav ul{
+    display:flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.login-box{
+    width: 350px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box h1{
+    color: darkgreen;
+}
+
+.login-box label{
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.login-box input{
+    width:100%;
+    padding: 10px;
+    margin-top:5px;
+    box-sizing: border-box;
+}
+
+.login-box button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: darkgreen;
+    color:white;
+    border: none;
+    cursor:pointer;
+}
+
+.login-box a{
+    color: darkgreen;
+    text-decoration: none;
+}
+
+footer{
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px){
+    nav{
+        flex-direction: column;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .login-box{
+        width:85%;
+        box-sizing: border-box;
+    }
+}
