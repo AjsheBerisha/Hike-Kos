@@ -26,7 +26,7 @@
             </section>
 
             <section class="search-section">
-                <h2>Gjej shtegun tënd</h2>
+                <h2>Kërko shtegun</h2>
                 <input type="text" id="searchInput" placeholder="Kërko shtigjet..." onkeyup="searchTrails()">
                
             </section>
@@ -102,7 +102,7 @@
                         <article class="trail" data-category="veshtira">
                             <img src="images/luboteni.jpg" alt="Luboteni">
                             <h3>Luboteni</h3>
-                            <p>2,498 m | Mesatare</p>
+                            <p>2,498 m | Vështirë</p>
                             <button onclick="showInfo('luboteni')">Shiko detajet</button>
 
                             <div id="luboteni" class="trail-info" hidden>
@@ -110,7 +110,7 @@
                                 <p>Lartësia: 2,498 m</p>
                                 <p>Distanca: 17.1 km vajtje-ardhje</p>
                                 <p>Kohëzgjatja: 9 orë</p>
-                                <p>Vështirësia: Vështirë</p>
+                                <p>Vështirësia: E vështirë</p>
                             </div>
                             </article>
 
@@ -148,9 +148,9 @@
                                 <img src="images/vajusha.jpeg" alt="Vajusha">
                                 <h3>Vajusha</h3>
                                 <p>2,057 m | Mesatare</p>
-                                <button onclick="showInfo('vertopi')">Shiko detajet</button>
+                                <button onclick="showInfo('vajusha')">Shiko detajet</button>
 
-                                <div id="vertopi" hidden>
+                                <div id="vajusha" hidden>
                                     <p>Lokacioni: Kelmend, Shqipëri</p>
                                     <p>Lartësia: 2,057 m</p>
                                     <p>Distanca: 8.8 km vajtje-ardhje</p>
@@ -168,8 +168,14 @@
                 <p>Kontrollo motin, merr ujë të mjaftueshëm dhe përgatitu para nisjes.</p>
                
             </section>
-    </main>
 
+            <div id="detailsPopup" class="details-popup" hidden>
+                <div class="popup-content">
+                    <button class="close-btn" onclick="closeInfo()">×</button>
+                    <div id = "popupInfo"></div>
+                </div>
+                </div>           
+    </main>
        <footer>
         <h3>HikeKos</h3>
         <p>Eksploro natyrën, zbulo Kosovën.</p>
