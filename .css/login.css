@@ -1,29 +1,34 @@
 body{
+    margin: 0;
     font-family: Arial, sans-serif;
     background-color: ivory;
-    color:darkslategray
-    margin: 0;
+    color: darkslategray;
 }
 
 header{
     background-color: darkgreen;
-    padding: 20px;
-}
+    padding: 20px 40px;
 
+}
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
 }
 
 nav h2{
-    color: white;
+    color:white;
+    margin: 0;
+    font-size: 24px;
 }
 
 nav ul{
-    display:flex;
-    gap: 20px;
+    display: flex;
+    gap: 25px;
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 nav a{
@@ -31,19 +36,40 @@ nav a{
     text-decoration: none;
 }
 
+@media(max-width: 768px){
+    header{
+        padding: 15px;
+    }
 
-.login-box{
-    width: 350px;
-    max-width: 100%;
-    margin: 50px auto;
-    padding: 25px;
-    background-color: white;
-    border-radius: 10px;
+    nav{
+        flex-direction: column;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    
+    }
+}
+
+
+main{
     text-align: center;
+    padding: 60px 20px;
 }
 
 .login-box h1{
     color: darkgreen;
+}
+
+.login-box p{
+    margin-bottom: 25px;
+}
+
+.login-box form{
+    width: 500px;
+    max-width: 100%;
+    margin:auto;
 }
 
 .login-box label{
@@ -79,21 +105,4 @@ footer{
     color: white;
     text-align: center;
     padding: 20px;
-}
-
-@media(max-width: 768px){
-    nav{
-        flex-direction: column;
-    }
-
-    nav ul{
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 0;
-    }
-
-    .login-box{
-        width:85%;
-        box-sizing: border-box;
-    }
 }
