@@ -29,10 +29,10 @@ nav a{
     text-decoration: none;
 }
 main{
-    width: 500px;
+    width: 600px;
     max-width: 90%;
     margin: 40px auto;
-    padding: 20px;
+    padding: 35px 45px;
     background-color: white;
     box-sizing: border-box;
 
@@ -52,12 +52,20 @@ input,select{
     box-sizing: border-box;
 }
 
-input[type="text"]
-input[type="email"]
-input[type="passsword"]
+input[type="text"],
+input[type="email"],
+input[type="password"],{
+    width: 100%;
+    padding: 12px;
+    margin-top:5px ;
+    box-sizing:border-box;
+    font-size: 16px;
+}
+
+
 
 select{
-    width: 100px;
+    width: auto;
 }
 button{
     width: 100%;
