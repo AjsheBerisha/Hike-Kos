@@ -78,11 +78,10 @@ button{
     font-size: 16px;
 }
 footer{
-    
     background-color: darkgreen;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 20px;
 }
 @media(max-width: 768px){
     header{

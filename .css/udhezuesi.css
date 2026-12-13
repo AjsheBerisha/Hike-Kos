@@ -35,84 +35,71 @@ nav a{
 }
 
 .guide{
-    padding: 40px;
+    padding: 30px;
+    text-align: center;
 }
 
 .guide h1{
     color: darkgreen;
-    text-align: center;
-    margin-bottom: 10px;
 }
 
 .intro{
-    text-align: center;
-    max-width: 750px;
-    margin: auto;
+    font-size: 17px;
+    margin-bottom: 35px;
 }
 
 .section-title{
     color:darkgreen;
-    margin-top: 40px;
-    text-align: center;
+    margin-bottom: 25px;
 }
 
 .guide-content{
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    gap: 15px;
+    flex-wrap: nowrap;
+}
+
+.guide-item,
+.guide-items{
+    width: 16%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.guide-item img,
+.guide-items img{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+    
+}
+.guide-item h3,
+.guide-items h3{
+    font-size: 14px;
+}
+
+.safety{
+    text-align: left;
+    background-color: white;
     margin-top: 25px;
-}
-
-.guide-item{
-    background-color: white;
-    padding: 20px;
-    width: 230px;
-}
-
-.guide-item h3{
-    color: darkgreen;
-    margin-top: 0;
-}
-
-.guide-item ul{
-    padding-left: 20px;
-}
-
-.preparation{
-    margin-top: 40px;
-}
-
-.preparation h2
-.safety h2{
-    margin-top: 35px;
     padding: 25px;
-    background-color: white;
-    border-left: 4px solid darkgreen;
 }
 
-.safety button{
-    background-color: darkgreen;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    cursor: pointer;
-    font-size: 15px;
+.safety h2{
+    color: darkgreen;
 }
 
-.safety button:hover{
-    background-color: seagreen;
-}
-
-#extraTips{
-    margin-top: 15px;
+.safety li{
+    margin-bottom: 10px;
 }
 
 footer{
     background-color: darkgreen;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 20px;
 }
 
 @media(max-width: 768px){
