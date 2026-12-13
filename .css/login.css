@@ -43,12 +43,19 @@ nav a{
 
     nav{
         flex-direction: column;
+        gap: 15px;
     }
 
     nav ul{
         flex-wrap: wrap;
         justify-content: center;
-    
+        gap: 15px; 
+    }
+    main{
+        padding: 30px 15px;
+    }
+    .login-box form{
+        width:100%;
     }
 }
 

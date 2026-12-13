@@ -103,12 +103,30 @@ footer{
 }
 
 @media(max-width: 768px){
+    header{
+        padding: 15px;
+    }
     nav{
         flex-direction: column;
+        gap: 15px;
     }
     nav ul{
         flex-wrap: wrap;
         justify-content: center;
+        gap: 15px;
+    }
+    .guide{
+        padding: 20px 15px;
+    }
+    .guide-content{
+        flex-wrap: wrap;
+    }
+    .guide-item,
+    .guide-items{
+        width: 45%;
+    }
+    .safety{
+        padding: 20px;
     }
 }
 
